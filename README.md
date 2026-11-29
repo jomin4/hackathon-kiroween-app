@@ -1,1 +1,1 @@
-# my-kiroween-app
+# hackathon-kiroween-app
